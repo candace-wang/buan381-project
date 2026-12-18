@@ -1,0 +1,374 @@
+{
+ "task": "regression",
+ "seed": 10,
+ "train_share": 0.7,
+ "K": 5,
+ "knots": 3,
+ "k": 11,
+ "partition_fingerprint": "070569f4e1c1c904082b96d2e9f3e2ecaee685421258c662b3be32200ded0972",
+ "n_train": 290,
+ "n_holdout": 124,
+ "error_metric": "RMSE, NT$10,000 per ping; CV = unweighted mean of fold RMSEs; SE = sample SD of fold RMSEs / sqrt(K)",
+ "models": {
+  "poly1": {
+   "label": "Degree 1 polynomial",
+   "parameters": 2,
+   "setting": null,
+   "in_sample_rmse": 10.29908503040186,
+   "cv_rmse": 10.229316513358688,
+   "cv_se": 0.8576939834800308,
+   "fold_rmse": [
+    13.63604371815969,
+    9.462928249076995,
+    9.085903571884092,
+    9.695156206723416,
+    9.266550820949245
+   ],
+   "holdout_rmse": 9.425523053817345,
+   "coefficients": [
+    37.689655172413765,
+    -9.564950932234122
+   ],
+   "basis": [
+    "1",
+    "z"
+   ],
+   "scaler": {
+    "columns": [
+     "mrt_distance_m"
+    ],
+    "mean": [
+     1119.5403222758625
+    ],
+    "sd": [
+     1295.2929228439575
+    ]
+   }
+  },
+  "poly2": {
+   "label": "Degree 2 polynomial",
+   "parameters": 3,
+   "setting": null,
+   "in_sample_rmse": 9.502367231393196,
+   "cv_rmse": 9.393919284114059,
+   "cv_se": 0.9392717689288488,
+   "fold_rmse": [
+    13.139314922618397,
+    8.582729856657595,
+    8.342169901409802,
+    8.653456557601483,
+    8.251925182283015
+   ],
+   "holdout_rmse": 9.001460768504936,
+   "coefficients": [
+    34.61460560684626,
+    -15.292081750400678,
+    3.0856898754829594
+   ],
+   "basis": [
+    "1",
+    "z",
+    "z^2"
+   ],
+   "scaler": {
+    "columns": [
+     "mrt_distance_m"
+    ],
+    "mean": [
+     1119.5403222758625
+    ],
+    "sd": [
+     1295.2929228439575
+    ]
+   }
+  },
+  "poly3": {
+   "label": "Degree 3 polynomial",
+   "parameters": 4,
+   "setting": null,
+   "in_sample_rmse": 9.16659151171773,
+   "cv_rmse": 9.069606315642805,
+   "cv_se": 0.9119848698370645,
+   "fold_rmse": [
+    12.666054386223266,
+    8.575453288348587,
+    7.987862307648281,
+    8.408772334972236,
+    7.709889261021653
+   ],
+   "holdout_rmse": 8.810349232684372,
+   "coefficients": [
+    32.024473794378224,
+    -16.555078817275632,
+    8.170248557117151,
+    -1.3391299781623607
+   ],
+   "basis": [
+    "1",
+    "z",
+    "z^2",
+    "z^3"
+   ],
+   "scaler": {
+    "columns": [
+     "mrt_distance_m"
+    ],
+    "mean": [
+     1119.5403222758625
+    ],
+    "sd": [
+     1295.2929228439575
+    ]
+   }
+  },
+  "poly4": {
+   "label": "Degree 4 polynomial",
+   "parameters": 5,
+   "setting": null,
+   "in_sample_rmse": 9.050299002127618,
+   "cv_rmse": 8.987198574178569,
+   "cv_se": 0.887066490735682,
+   "fold_rmse": [
+    12.452242435458848,
+    8.647170022719916,
+    8.045420622741027,
+    8.311141209345374,
+    7.480018580627683
+   ],
+   "holdout_rmse": 8.698709260447613,
+   "coefficients": [
+    30.633293841353947,
+    -13.578945969177106,
+    13.143754607541009,
+    -5.757721470441489,
+    0.7574538627713925
+   ],
+   "basis": [
+    "1",
+    "z",
+    "z^2",
+    "z^3",
+    "z^4"
+   ],
+   "scaler": {
+    "columns": [
+     "mrt_distance_m"
+    ],
+    "mean": [
+     1119.5403222758625
+    ],
+    "sd": [
+     1295.2929228439575
+    ]
+   }
+  },
+  "spline": {
+   "label": "Natural cubic spline",
+   "parameters": 5,
+   "setting": null,
+   "in_sample_rmse": 9.03207053756567,
+   "cv_rmse": 8.966426930619724,
+   "cv_se": 0.8999276910447408,
+   "fold_rmse": [
+    12.488572150588853,
+    8.671836098758524,
+    7.978959566458306,
+    8.178813517090967,
+    7.513953320201967
+   ],
+   "holdout_rmse": 8.696670956611747,
+   "coefficients": [
+    42.606696528567454,
+    -10.27360508104496,
+    -888.4046311708995,
+    2457.188822575212,
+    -1644.6620976366703
+   ],
+   "basis": [
+    "N1 = 1",
+    "N2 = z",
+    "N3 = d1(z) - d4(z)",
+    "N4 = d2(z) - d4(z)",
+    "N5 = d3(z) - d4(z)"
+   ],
+   "scaler": {
+    "columns": [
+     "mrt_distance_m"
+    ],
+    "mean": [
+     1119.5403222758625
+    ],
+    "sd": [
+     1295.2929228439575
+    ]
+   },
+   "knots_raw": [
+    23.38284,
+    289.3248,
+    492.2313,
+    1540.11575,
+    6488.021
+   ],
+   "knots_z": [
+    -0.8462622337726734,
+    -0.6409480879838619,
+    -0.48429896528619715,
+    0.3246952255407356,
+    4.14460743438407
+   ]
+  },
+  "linear": {
+   "label": "Multivariate linear",
+   "parameters": 4,
+   "setting": null,
+   "in_sample_rmse": 9.498053003425095,
+   "cv_rmse": 9.497041007917298,
+   "cv_se": 0.924178657817862,
+   "fold_rmse": [
+    13.170077717903517,
+    8.63855851612306,
+    8.4733829867796,
+    8.283471367251332,
+    8.919714451528979
+   ],
+   "holdout_rmse": 8.50170604045715,
+   "coefficients": [
+    37.689655172413765,
+    -2.877095992554679,
+    -7.088691244376334,
+    3.945421428824259
+   ],
+   "basis": [
+    "1",
+    "z_age",
+    "z_mrt",
+    "z_stores"
+   ],
+   "raw_unit_coefficients": [
+    42.9587537605193,
+    -0.2584089746905183,
+    -0.005472654964262706,
+    1.3612030501905859
+   ],
+   "raw_unit_basis": [
+    "1",
+    "house_age_years",
+    "mrt_distance_m",
+    "convenience_store_count"
+   ],
+   "scaler": {
+    "columns": [
+     "house_age_years",
+     "mrt_distance_m",
+     "convenience_store_count"
+    ],
+    "mean": [
+     17.823793103448267,
+     1119.5403222758625,
+     4.0137931034482754
+    ],
+    "sd": [
+     11.133885717399764,
+     1295.2929228439575,
+     2.8984811841788405
+    ]
+   }
+  },
+  "knn": {
+   "label": "K-nearest neighbors",
+   "parameters": null,
+   "setting": "k = 11",
+   "in_sample_rmse": 8.334924223559694,
+   "cv_rmse": 8.859427632032615,
+   "cv_se": 1.1013306090180672,
+   "fold_rmse": [
+    13.254499174293857,
+    7.545508648822157,
+    7.650504987271989,
+    7.896583812489171,
+    7.950041537285896
+   ],
+   "holdout_rmse": 7.95003885746755,
+   "scaler": {
+    "columns": [
+     "house_age_years",
+     "mrt_distance_m",
+     "convenience_store_count"
+    ],
+    "mean": [
+     17.823793103448267,
+     1119.5403222758625,
+     4.0137931034482754
+    ],
+    "sd": [
+     11.133885717399764,
+     1295.2929228439575,
+     2.8984811841788405
+    ]
+   }
+  }
+ },
+ "selection": {
+  "strict_min_degree": 4,
+  "one_se_degree": 2,
+  "one_se_threshold": 9.874265064914251
+ },
+ "finalists": [
+  "poly2",
+  "spline",
+  "linear",
+  "knn"
+ ],
+ "ranking_by_cv": [
+  "knn",
+  "spline",
+  "poly2",
+  "linear"
+ ],
+ "within_one_se_of_best": [
+  "spline",
+  "poly2",
+  "linear"
+ ],
+ "comparisons": [
+  {
+   "what": "Spline versus the selected polynomial",
+   "a": "spline",
+   "b": "poly2",
+   "cvA": 8.966426930619724,
+   "cvB": 9.393919284114059,
+   "diff": -0.4274923534943351,
+   "lower": "spline",
+   "withinOneSE": true,
+   "seRef": 0.8999276910447408,
+   "holdoutA": 8.696670956611747,
+   "holdoutB": 9.001460768504936
+  },
+  {
+   "what": "Multivariate linear versus the selected polynomial",
+   "a": "linear",
+   "b": "poly2",
+   "cvA": 9.497041007917298,
+   "cvB": 9.393919284114059,
+   "diff": 0.10312172380323936,
+   "lower": "poly2",
+   "withinOneSE": true,
+   "seRef": 0.9392717689288488,
+   "holdoutA": 8.50170604045715,
+   "holdoutB": 9.001460768504936
+  },
+  {
+   "what": "KNN versus multivariate linear",
+   "a": "knn",
+   "b": "linear",
+   "cvA": 8.859427632032615,
+   "cvB": 9.497041007917298,
+   "diff": -0.6376133758846834,
+   "lower": "knn",
+   "withinOneSE": true,
+   "seRef": 1.1013306090180672,
+   "holdoutA": 7.95003885746755,
+   "holdoutB": 8.50170604045715
+  }
+ ]
+}

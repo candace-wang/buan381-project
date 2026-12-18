@@ -1,0 +1,189 @@
+{
+ "note": "Descriptive statistics over all rows (Parts 1 and 5); SD uses n - 1; correlations are Pearson.",
+ "regression": {
+  "dataset": "real_estate_uci_clean.csv",
+  "n": 414,
+  "summaries": {
+   "house_age_years": {
+    "n": 414,
+    "mean": 17.71256038647343,
+    "median": 16.1,
+    "sd": 11.392484533242536,
+    "min": 0,
+    "max": 43.8
+   },
+   "mrt_distance_m": {
+    "n": 414,
+    "mean": 1083.8856889130436,
+    "median": 492.2313,
+    "sd": 1262.1095954078514,
+    "min": 23.38284,
+    "max": 6488.021
+   },
+   "convenience_store_count": {
+    "n": 414,
+    "mean": 4.094202898550725,
+    "median": 4,
+    "sd": 2.945561805663617,
+    "min": 0,
+    "max": 10
+   },
+   "price_per_ping_10k_ntd": {
+    "n": 414,
+    "mean": 37.98019323671498,
+    "median": 38.45,
+    "sd": 13.606487697735314,
+    "min": 7.6,
+    "max": 117.5
+   }
+  },
+  "correlations": {
+   "house_age_years": {
+    "house_age_years": 1,
+    "mrt_distance_m": 0.025622047362740975,
+    "convenience_store_count": 0.0495925129239638,
+    "price_per_ping_10k_ntd": -0.21056704627721679
+   },
+   "mrt_distance_m": {
+    "house_age_years": 0.025622047362740975,
+    "mrt_distance_m": 1,
+    "convenience_store_count": -0.6025191447226252,
+    "price_per_ping_10k_ntd": -0.6736128553689181
+   },
+   "convenience_store_count": {
+    "house_age_years": 0.0495925129239638,
+    "mrt_distance_m": -0.6025191447226252,
+    "convenience_store_count": 1,
+    "price_per_ping_10k_ntd": 0.5710049111111485
+   },
+   "price_per_ping_10k_ntd": {
+    "house_age_years": -0.21056704627721679,
+    "mrt_distance_m": -0.6736128553689181,
+    "convenience_store_count": 0.5710049111111485,
+    "price_per_ping_10k_ntd": 1
+   }
+  },
+  "key_input": "mrt_distance_m",
+  "transaction_year_counts": {
+   "2012": 126,
+   "2013": 288
+  }
+ },
+ "classification": {
+  "dataset": "raisin_uci_clean.csv",
+  "n": 900,
+  "summaries": {
+   "area_px": {
+    "n": 900,
+    "mean": 87804.12777777777,
+    "median": 78902,
+    "sd": 39002.11139007148,
+    "min": 25387,
+    "max": 235047
+   },
+   "eccentricity": {
+    "n": 900,
+    "mean": 0.781542150033333,
+    "median": 0.798846044,
+    "sd": 0.0903184099316067,
+    "min": 0.348729642,
+    "max": 0.96212444
+   },
+   "extent": {
+    "n": 900,
+    "mean": 0.6995079264077781,
+    "median": 0.7073669579999999,
+    "sd": 0.05346820028815933,
+    "min": 0.379856115,
+    "max": 0.835454545
+   }
+  },
+  "by_class": {
+   "area_px": {
+    "0": {
+     "n": 450,
+     "mean": 63413.46666666667,
+     "median": 61420,
+     "sd": 17727.76879464885,
+     "min": 25387,
+     "max": 180898
+    },
+    "1": {
+     "n": 450,
+     "mean": 112194.78888888888,
+     "median": 104426.5,
+     "sd": 39229.8978724143,
+     "min": 40702,
+     "max": 235047
+    }
+   },
+   "eccentricity": {
+    "0": {
+     "n": 450,
+     "mean": 0.7419595361888894,
+     "median": 0.766472009,
+     "sd": 0.09236172917880658,
+     "min": 0.348729642,
+     "max": 0.923770364
+    },
+    "1": {
+     "n": 450,
+     "mean": 0.8211247638777783,
+     "median": 0.8319530319999999,
+     "sd": 0.06827710936302075,
+     "min": 0.500990716,
+     "max": 0.96212444
+    }
+   },
+   "extent": {
+    "0": {
+     "n": 450,
+     "mean": 0.7077742460777776,
+     "median": 0.7103209805,
+     "sd": 0.04344223016498102,
+     "min": 0.454188929,
+     "max": 0.835454545
+    },
+    "1": {
+     "n": 450,
+     "mean": 0.6912416067377781,
+     "median": 0.702900311,
+     "sd": 0.060826542002917906,
+     "min": 0.379856115,
+     "max": 0.830632225
+    }
+   }
+  },
+  "correlations": {
+   "area_px": {
+    "area_px": 1,
+    "eccentricity": 0.33610660294619055,
+    "extent": -0.01349934348600833,
+    "variety": 0.6257154269613708
+   },
+   "eccentricity": {
+    "area_px": 0.33610660294619055,
+    "eccentricity": 1,
+    "extent": -0.36106149402568166,
+    "variety": 0.4384999974836599
+   },
+   "extent": {
+    "area_px": -0.01349934348600833,
+    "eccentricity": -0.36106149402568166,
+    "extent": 1,
+    "variety": -0.15468850374219711
+   },
+   "variety": {
+    "area_px": 0.6257154269613708,
+    "eccentricity": 0.4384999974836599,
+    "extent": -0.15468850374219711,
+    "variety": 1
+   }
+  },
+  "class_counts": {
+   "0": 450,
+   "1": 450
+  },
+  "majority_baseline": 0.5
+ }
+}

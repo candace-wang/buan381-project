@@ -1,0 +1,425 @@
+{
+ "task": "classification",
+ "seed": 10,
+ "train_share": 0.7,
+ "K": 5,
+ "k": 11,
+ "partition_fingerprint": "ca60c2cd245dfa1ea13f4faf27f6f22a87a1868421bb4b9d9f66ca7b88b25536",
+ "n_train": 630,
+ "n_holdout": 270,
+ "positive_class": "1 = Besni",
+ "benchmark_threshold": 0.5,
+ "cv_accuracy": "unweighted mean of fold accuracies; SE = sample SD / sqrt(K)",
+ "cv_auc_method": "mean of fold AUCs",
+ "selected_by_cv_accuracy": "logit",
+ "ranking_by_cv_accuracy": [
+  "logit",
+  "knn",
+  "lpm",
+  "probit"
+ ],
+ "ranking_by_cv_auc": [
+  "logit",
+  "lpm",
+  "probit",
+  "knn"
+ ],
+ "same_ranking": false,
+ "tied_at_top": [
+  "logit"
+ ],
+ "baseline": {
+  "majority_class": 1,
+  "training_counts_0_1": [
+   307,
+   323
+  ],
+  "in_sample_accuracy": 0.5126984126984127,
+  "cv_accuracy": 0.4714285714285714,
+  "fold_accuracy": [
+   0.3968253968253968,
+   0.4126984126984127,
+   0.5238095238095238,
+   0.5238095238095238,
+   0.5
+  ],
+  "holdout_accuracy": 0.4703703703703704,
+  "full_data_baseline": 0.5
+ },
+ "lpm_out_of_range": {
+  "trainBelow0": 21,
+  "trainAbove1": 68,
+  "holdBelow0": 11,
+  "holdAbove1": 19
+ },
+ "all_fits_converged": true,
+ "models": {
+  "lpm": {
+   "label": "M1 Linear probability model",
+   "parameters": 4,
+   "setting": null,
+   "in_sample_accuracy": 0.8650793650793651,
+   "cv_accuracy": 0.8634920634920636,
+   "cv_accuracy_se": 0.010163689265766416,
+   "holdout_accuracy": 0.8481481481481481,
+   "in_sample_auc": 0.9240628876271921,
+   "cv_auc": 0.9251902272604028,
+   "cv_auc_method": "mean of fold AUCs",
+   "holdout_auc": 0.9048510544573537,
+   "fold_accuracy": [
+    0.8333333333333334,
+    0.8809523809523809,
+    0.8888888888888888,
+    0.8492063492063492,
+    0.8650793650793651
+   ],
+   "fold_auc": [
+    0.9023684210526316,
+    0.9368503118503119,
+    0.947979797979798,
+    0.8898989898989899,
+    0.9488536155202821
+   ],
+   "scaler": {
+    "columns": [
+     "area_px",
+     "eccentricity",
+     "extent"
+    ],
+    "mean": [
+     88868.26984126984,
+     0.7843785207746024,
+     0.6985707175206349
+    ],
+    "sd": [
+     40064.55290600694,
+     0.0881194508377687,
+     0.053204285990896355
+    ]
+   },
+   "coefficients": [
+    0.5126984126984114,
+    0.27157397403519484,
+    0.12471017250003315,
+    -0.027761622554291564
+   ],
+   "basis": [
+    "1",
+    "z_area",
+    "z_ecc",
+    "z_ext"
+   ],
+   "estimation": "least squares (QR)",
+   "iterations": 0,
+   "converged": true,
+   "loglik": null,
+   "grad_max_per_obs": null,
+   "fold_convergence": [
+    {
+     "iterations": 0,
+     "converged": true,
+     "grad_max_per_obs": null
+    },
+    {
+     "iterations": 0,
+     "converged": true,
+     "grad_max_per_obs": null
+    },
+    {
+     "iterations": 0,
+     "converged": true,
+     "grad_max_per_obs": null
+    },
+    {
+     "iterations": 0,
+     "converged": true,
+     "grad_max_per_obs": null
+    },
+    {
+     "iterations": 0,
+     "converged": true,
+     "grad_max_per_obs": null
+    }
+   ],
+   "holdout_confusion_at_0_5": {
+    "TN": 128,
+    "FP": 15,
+    "FN": 26,
+    "TP": 101,
+    "sensitivity": 0.7952755905511811,
+    "specificity": 0.8951048951048951
+   }
+  },
+  "logit": {
+   "label": "M2 Logit",
+   "parameters": 4,
+   "setting": null,
+   "in_sample_accuracy": 0.8666666666666667,
+   "cv_accuracy": 0.8682539682539684,
+   "cv_accuracy_se": 0.01432973816291094,
+   "holdout_accuracy": 0.8407407407407408,
+   "in_sample_auc": 0.9245469489012818,
+   "cv_auc": 0.9257070335215698,
+   "cv_auc_method": "mean of fold AUCs",
+   "holdout_auc": 0.9082099003358846,
+   "fold_accuracy": [
+    0.8412698412698413,
+    0.8650793650793651,
+    0.9047619047619048,
+    0.8333333333333334,
+    0.8968253968253969
+   ],
+   "fold_auc": [
+    0.9005263157894737,
+    0.9326923076923077,
+    0.9507575757575758,
+    0.8949494949494949,
+    0.9496094734189973
+   ],
+   "scaler": {
+    "columns": [
+     "area_px",
+     "eccentricity",
+     "extent"
+    ],
+    "mean": [
+     88868.26984126984,
+     0.7843785207746024,
+     0.6985707175206349
+    ],
+    "sd": [
+     40064.55290600694,
+     0.0881194508377687,
+     0.053204285990896355
+    ]
+   },
+   "coefficients": [
+    0.5785368157451236,
+    2.7850081370908932,
+    0.9908618772003631,
+    -0.26147065910707
+   ],
+   "basis": [
+    "1",
+    "z_area",
+    "z_ecc",
+    "z_ext"
+   ],
+   "estimation": "Newton-Raphson maximum likelihood",
+   "iterations": 8,
+   "converged": true,
+   "loglik": -223.68013478482496,
+   "grad_max_per_obs": 7.612957883143931e-17,
+   "fold_convergence": [
+    {
+     "iterations": 8,
+     "converged": true,
+     "grad_max_per_obs": 4.449703392346858e-17
+    },
+    {
+     "iterations": 8,
+     "converged": true,
+     "grad_max_per_obs": 3.282206957721197e-17
+    },
+    {
+     "iterations": 8,
+     "converged": true,
+     "grad_max_per_obs": 2.3725097063309786e-17
+    },
+    {
+     "iterations": 8,
+     "converged": true,
+     "grad_max_per_obs": 1.2776376077035531e-17
+    },
+    {
+     "iterations": 8,
+     "converged": true,
+     "grad_max_per_obs": 1.5905073774779417e-17
+    }
+   ],
+   "holdout_confusion_at_0_5": {
+    "TN": 119,
+    "FP": 24,
+    "FN": 19,
+    "TP": 108,
+    "sensitivity": 0.8503937007874016,
+    "specificity": 0.8321678321678322
+   }
+  },
+  "probit": {
+   "label": "M3 Probit",
+   "parameters": 4,
+   "setting": null,
+   "in_sample_accuracy": 0.8603174603174604,
+   "cv_accuracy": 0.8603174603174603,
+   "cv_accuracy_se": 0.012447926302665158,
+   "holdout_accuracy": 0.8407407407407408,
+   "in_sample_auc": 0.9231956111777816,
+   "cv_auc": 0.923252232585566,
+   "cv_auc_method": "mean of fold AUCs",
+   "holdout_auc": 0.9067782611089698,
+   "fold_accuracy": [
+    0.8333333333333334,
+    0.8571428571428571,
+    0.8888888888888888,
+    0.8333333333333334,
+    0.8888888888888888
+   ],
+   "fold_auc": [
+    0.895,
+    0.9261954261954262,
+    0.9497474747474748,
+    0.8964646464646465,
+    0.9488536155202821
+   ],
+   "scaler": {
+    "columns": [
+     "area_px",
+     "eccentricity",
+     "extent"
+    ],
+    "mean": [
+     88868.26984126984,
+     0.7843785207746024,
+     0.6985707175206349
+    ],
+    "sd": [
+     40064.55290600694,
+     0.0881194508377687,
+     0.053204285990896355
+    ]
+   },
+   "coefficients": [
+    0.2650650009646461,
+    1.4045919953952082,
+    0.5355746076698331,
+    -0.03039043301510338
+   ],
+   "basis": [
+    "1",
+    "z_area",
+    "z_ecc",
+    "z_ext"
+   ],
+   "estimation": "Newton-Raphson maximum likelihood",
+   "iterations": 7,
+   "converged": true,
+   "loglik": -233.0925704271911,
+   "grad_max_per_obs": 3.6795963101862333e-16,
+   "fold_convergence": [
+    {
+     "iterations": 7,
+     "converged": true,
+     "grad_max_per_obs": 9.114182072195606e-16
+    },
+    {
+     "iterations": 7,
+     "converged": true,
+     "grad_max_per_obs": 1.7005797123226605e-16
+    },
+    {
+     "iterations": 7,
+     "converged": true,
+     "grad_max_per_obs": 1.821735002708342e-16
+    },
+    {
+     "iterations": 7,
+     "converged": true,
+     "grad_max_per_obs": 2.234802047659206e-16
+    },
+    {
+     "iterations": 7,
+     "converged": true,
+     "grad_max_per_obs": 4.6699857385026426e-17
+    }
+   ],
+   "holdout_confusion_at_0_5": {
+    "TN": 121,
+    "FP": 22,
+    "FN": 21,
+    "TP": 106,
+    "sensitivity": 0.8346456692913385,
+    "specificity": 0.8461538461538461
+   }
+  },
+  "knn": {
+   "label": "M4 K-nearest neighbors",
+   "parameters": null,
+   "setting": "k = 11",
+   "in_sample_accuracy": 0.8714285714285714,
+   "cv_accuracy": 0.8650793650793652,
+   "cv_accuracy_se": 0.008323879747382152,
+   "holdout_accuracy": 0.8148148148148148,
+   "in_sample_auc": 0.9439093998648662,
+   "cv_auc": 0.912278631509208,
+   "cv_auc_method": "mean of fold AUCs",
+   "holdout_auc": 0.8960684984307031,
+   "fold_accuracy": [
+    0.8412698412698413,
+    0.873015873015873,
+    0.8809523809523809,
+    0.8492063492063492,
+    0.8809523809523809
+   ],
+   "fold_auc": [
+    0.8992105263157895,
+    0.9117723492723493,
+    0.9253787878787879,
+    0.8944444444444445,
+    0.9305870496346687
+   ],
+   "scaler": {
+    "columns": [
+     "area_px",
+     "eccentricity",
+     "extent"
+    ],
+    "mean": [
+     88868.26984126984,
+     0.7843785207746024,
+     0.6985707175206349
+    ],
+    "sd": [
+     40064.55290600694,
+     0.0881194508377687,
+     0.053204285990896355
+    ]
+   },
+   "coefficients": null,
+   "basis": null,
+   "estimation": "none (k = 11)",
+   "iterations": null,
+   "converged": true,
+   "fold_convergence": [
+    {
+     "iterations": null,
+     "converged": true
+    },
+    {
+     "iterations": null,
+     "converged": true
+    },
+    {
+     "iterations": null,
+     "converged": true
+    },
+    {
+     "iterations": null,
+     "converged": true
+    },
+    {
+     "iterations": null,
+     "converged": true
+    }
+   ],
+   "holdout_confusion_at_0_5": {
+    "TN": 121,
+    "FP": 22,
+    "FN": 28,
+    "TP": 99,
+    "sensitivity": 0.7795275590551181,
+    "specificity": 0.8461538461538461
+   }
+  }
+ }
+}
