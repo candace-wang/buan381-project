@@ -253,3 +253,13 @@ Another thing I learned from this project was how to incorporate AI more effecti
 **Verify:** Confirm all six local acceptance tests pass and deliver the final HTML and matching build kit.
 
 *Final result:* Claude reported all six local acceptance tests passing. Both replication scripts remained unchanged, and the final build reproduced the verified HTML. GitHub publishing and submission packaging remained pending.
+
+## Prompt 11 — Repository verification and prompt log update
+
+**Prompt (verbatim):**
+
+> I have published my completed BUAN 381 project on GitHub. Verify that my repository contains the required activity, datasets, codebook, README, prompt log, and R and Python replication scripts.
+>
+> Confirm that index.html is at the repository root. Append this prompt to my prompt log. Do not change any other files or model results. Commit the prompt log update and provide the pull request for my review.
+
+*Result:* Claude confirmed that the repository contains `index.html` at the root, the raw and cleaned Real Estate Valuation and Raisin datasets with partition and reference exports in `data/`, `codebook.md`, `README.md`, `prompt-log.md`, and `scripts/replication.R` and `scripts/replication.py`. Only this prompt log entry was added; no other files or model results were changed.
